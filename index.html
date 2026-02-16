@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Header Section -->
+  <section class="bg-slate-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h1 class="text-4xl font-bold">PRODUCTS</h1>
+      <p class="mt-2 text-gray-300">Home / Shop</p>
+    </div>
+  </section>
+
+  <!-- Main Section -->
+  <section class="max-w-7xl mx-auto px-4 py-10">
+    <div class="flex flex-col lg:flex-row gap-8">
+
+      <!-- Sidebar -->
+      <aside class="w-full lg:w-1/4 space-y-6">
+
+        <!-- Search -->
+        <div>
+          <input type="text" placeholder="Type Here"
+            class="w-full bg-orange-500 text-white placeholder-white px-4 py-3 rounded-md focus:outline-none" />
+        </div>
+
+        <!-- Price Filter -->
+        <div class="bg-white p-5 rounded-lg shadow">
+          <h3 class="font-semibold mb-4">Price</h3>
+          <input type="range" class="w-full accent-orange-500">
+          <div class="flex justify-between text-sm text-gray-500 mt-2">
+            <span>$10 - $100</span>
+            <button class="bg-gray-200 px-3 py-1 rounded text-sm">Apply</button>
+          </div>
+        </div>
+
+        <!-- Categories -->
+        <div class="bg-white p-5 rounded-lg shadow">
+          <h3 class="font-semibold mb-4">Categories</h3>
+          <ul class="space-y-3 text-gray-600">
+            <li class="hover:text-orange-500 cursor-pointer">Web Development</li>
+            <li class="hover:text-orange-500 cursor-pointer">Social Marketing</li>
+            <li class="hover:text-orange-500 cursor-pointer">Technology</li>
+            <li class="hover:text-orange-500 cursor-pointer">Business & Finance</li>
+          </ul>
+        </div>
+
+      </aside>
+
+      <!-- Products Area -->
+      <div class="w-full lg:w-3/4">
+
+        <!-- Top Bar -->
+        <div class="flex flex-col sm:flex-row justify-between items-center mb-6 gap-4">
+          <p class="text-gray-600">Showing 1–9 of 12 Results</p>
+          <select class="bg-white px-4 py-2 rounded shadow text-gray-600">
+            <option>Sort By Popular</option>
+            <option>Price Low to High</option>
+            <option>Price High to Low</option>
+          </select>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Product Card -->
+          <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-5 text-center">
+            <img src="https://via.placeholder.com/200x150"
+              class="mx-auto mb-4 rounded" alt="">
+            <h3 class="font-semibold">Sofa Chair</h3>
+            <p class="text-gray-500 text-sm">$25.00 <span class="line-through">$30.00</span></p>
+            <div class="text-orange-500 my-2">★★★★★</div>
+            <button class="bg-orange-500 text-white px-4 py-2 rounded hover:bg-orange-600">
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- Repeat Product -->
+          <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-5 text-center">
+            <img src="https://via.placeholder.com/200x150"
+              class="mx-auto mb-4 rounded" alt="">
+            <h3 class="font-semibold">Relax Chair</h3>
+            <p class="text-gray-500 text-sm">$25.00 <span class="line-through">$30.00</span></p>
+            <div class="text-orange-500 my-2">★★★★★</div>
+            <button class="bg-orange-500 text-white px-4 py-2 rounded hover:bg-orange-600">
+              Add to Cart
+            </button>
+          </div>
+
+          <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-5 text-center">
+            <img src="https://via.placeholder.com/200x150"
+              class="mx-auto mb-4 rounded" alt="">
+            <h3 class="font-semibold">Office Chair</h3>
+            <p class="text-gray-500 text-sm">$25.00 <span class="line-through">$30.00</span></p>
+            <div class="text-orange-500 my-2">★★★★★</div>
+            <button class="bg-orange-500 text-white px-4 py-2 rounded hover:bg-orange-600">
+              Add to Cart
+            </button>
+          </div>
+
+          <!-- More Cards -->
+          <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-5 text-center">
+            <img src="https://via.placeholder.com/200x150"
+              class="mx-auto mb-4 rounded" alt="">
+            <h3 class="font-semibold">Long Stool</h3>
+            <p class="text-gray-500 text-sm">$25.00 <span class="line-through">$30.00</span></p>
+            <div class="text-orange-500 my-2">★★★★★</div>
+            <button class="bg-orange-500 text-white px-4 py-2 rounded hover:bg-orange-600">
+              Add to Cart
+            </button>
+          </div>
+
+          <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-5 text-center">
+            <img src="https://via.placeholder.com/200x150"
+              class="mx-auto mb-4 rounded" alt="">
+            <h3 class="font-semibold">Round Chair</h3>
+            <p class="text-gray-500 text-sm">$25.00 <span class="line-through">$30.00</span></p>
+            <div class="text-orange-500 my-2">★★★★★</div>
+            <button class="bg-orange-500 text-white px-4 py-2 rounded hover:bg-orange-600">
+              Add to Cart
+            </button>
+          </div>
+
+          <div class="bg-white rounded-lg shadow hover:shadow-lg transition p-5 text-center">
+            <img src="https://via.placeholder.com/200x150"
+              class="mx-auto mb-4 rounded" alt="">
+            <h3 class="font-semibold">Boss Sofa</h3>
+            <p class="text-gray-500 text-sm">$25.00 <span class="line-through">$30.00</span></p>
+            <div class="text-orange-500 my-2">★★★★★</div>
+            <button class="bg-orange-500 text-white px-4 py-2 rounded hover:bg-orange-600">
+              Add to Cart
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
